@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 100" role="img" aria-labelledby="t">
+  <title id="t">Drapeau franco-ontarien : moitié verte avec un lys blanc, moitié blanche avec un trille vert</title>
+  <defs>
+    <g id="lys">
+      <path d="M50 4C59 15 65 28 61 42 59 49 54 53 50 58 46 53 41 49 39 42 35 28 41 15 50 4Z"/>
+      <path d="M44 57C41 44 35 32 25 29 15 26 9 36 14 45 16 49 21 49 22 45 20 41 23 37 27 38 34 40 37 50 38 59Z"/>
+      <path d="M56 57C59 44 65 32 75 29 85 26 91 36 86 45 84 49 79 49 78 45 80 41 77 37 73 38 66 40 63 50 62 59Z"/>
+      <rect x="31" y="57" width="38" height="7" rx="2.5"/>
+      <path d="M42 64C39 72 33 77 25 79 34 84 43 79 46 71L50 86 54 71C57 79 66 84 75 79 67 77 61 72 58 64Z"/>
+    </g>
+    <g id="trille" fill="none" stroke-linejoin="round">
+      <path d="M50 50C39 38 39 18 50 9 61 18 61 38 50 50Z"/>
+      <path d="M50 50C39 38 39 18 50 9 61 18 61 38 50 50Z" transform="rotate(120 50 50)"/>
+      <path d="M50 50C39 38 39 18 50 9 61 18 61 38 50 50Z" transform="rotate(240 50 50)"/>
+      <path d="M50 50C47 43 47 36 50 30 53 36 53 43 50 50Z" transform="rotate(60 50 50)"/>
+      <path d="M50 50C47 43 47 36 50 30 53 36 53 43 50 50Z" transform="rotate(180 50 50)"/>
+      <path d="M50 50C47 43 47 36 50 30 53 36 53 43 50 50Z" transform="rotate(300 50 50)"/>
+    </g>
+  </defs>
+  <rect width="100" height="100" fill="#009A44"/>
+  <rect x="100" width="100" height="100" fill="#FFFFFF"/>
+  <use href="#lys" fill="#FFFFFF" transform="translate(18 16) scale(.64)"/>
+  <use href="#trille" stroke="#009A44" stroke-width="4" transform="translate(118 18) scale(.64)"/>
+  <rect x=".5" y=".5" width="199" height="99" fill="none" stroke="#00000014"/>
+</svg>

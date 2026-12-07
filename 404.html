@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr-CA" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <base href="/vert-et-blanc/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page introuvable — Vert et blanc, clic par clic</title>
+  <meta name="description" content="Cette page n'existe pas. Retournez à l'accueil du portail Vert et blanc, clic par clic.">
+  <meta name="author" content="Étienne Etoka">
+  <meta name="keywords" content="francophonie ontarienne, Franco-Ontariens, drapeau franco-ontarien, Cornwall, Collège Boréal, histoire, patrimoine, culture, vivre en français, GEN1038">
+  <meta name="theme-color" content="#0b3d24">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_CA">
+  <meta property="og:site_name" content="Vert et blanc, clic par clic">
+  <meta property="og:title" content="Page introuvable — Vert et blanc, clic par clic">
+  <meta property="og:description" content="Cette page n'existe pas. Retournez à l'accueil du portail Vert et blanc, clic par clic.">
+  <meta property="og:image" content="https://eyepcos-ui.github.io/vert-et-blanc/assets/images/photos/cornwall-2.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/playfair-display-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/theme-init.js"></script>
+  <script src="assets/js/data/recherche.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="lien-evitement" href="#contenu">Aller au contenu principal</a>
+  <div class="barre-lecture" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="Vert et blanc, clic par clic — Accueil">
+        <img src="assets/images/logo.svg" alt="" width="44" height="44">
+        <span class="brand__texte">
+          <span class="brand__nom">Vert et blanc</span>
+          <span class="brand__sous">clic par clic</span>
+        </span>
+      </a>
+      <nav class="nav" id="navigation" aria-label="Navigation principale">
+        <ul class="nav__liste">
+          <li><a class="nav__lien" href="index.html">Accueil</a></li>
+          <li><a class="nav__lien" href="histoire.html">Histoire</a></li>
+          <li><a class="nav__lien" href="patrimoine.html">Patrimoine</a></li>
+          <li><a class="nav__lien" href="culture.html">Culture</a></li>
+          <li><a class="nav__lien" href="vivre-en-francais.html">Vivre en français</a></li>
+          <li><a class="nav__lien" href="parcours.html">Mon parcours</a></li>
+          <li><a class="nav__lien" href="quiz.html">Quiz</a></li>
+          <li><a class="nav__lien" href="references.html">Sources</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" type="button" data-ouvrir-recherche aria-label="Rechercher dans le site (raccourci : touche /)" title="Rechercher (/)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
+        <button class="icon-btn theme-toggle" type="button" aria-pressed="false" aria-label="Activer le mode sombre"><svg class="icone-soleil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="icone-lune" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+        <button class="icon-btn nav-toggle" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Ouvrir le menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <dialog class="recherche-dialog" id="recherche" aria-labelledby="recherche-titre">
+    <h2 class="visually-hidden" id="recherche-titre">Rechercher dans le site</h2>
+    <div class="recherche__champ">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <label class="visually-hidden" for="recherche-champ">Mot à rechercher</label>
+      <input id="recherche-champ" type="search" placeholder="Rechercher : Montfort, drapeau, Cornwall…" autocomplete="off" spellcheck="false">
+      <button class="recherche__fermer" type="button" data-fermer>Échap</button>
+    </div>
+    <p class="recherche__aide" id="recherche-aide" aria-live="polite">Tapez au moins deux lettres : par exemple « Montfort », « drapeau » ou « Cornwall ».</p>
+    <div class="recherche__suggestions" role="group" aria-label="Suggestions de recherche">
+      <button class="puce" type="button" data-suggestion="Règlement 17">Règlement 17</button>
+      <button class="puce" type="button" data-suggestion="Cornwall">Cornwall</button>
+      <button class="puce" type="button" data-suggestion="drapeau">Drapeau</button>
+      <button class="puce" type="button" data-suggestion="Montfort">Montfort</button>
+      <button class="puce" type="button" data-suggestion="immigrants">Immigrants</button>
+      <button class="puce" type="button" data-suggestion="école">Écoles</button>
+    </div>
+    <ul class="recherche__resultats" id="recherche-resultats"></ul>
+  </dialog>
+
+  <main id="contenu" tabindex="-1">
+    <section class="section" aria-labelledby="titre-404">
+      <div class="container--etroit texte-centre">
+        <img src="assets/images/drapeau-franco-ontarien.svg" alt="" width="240" height="120" style="margin:0 auto 2rem;border-radius:6px;box-shadow:var(--ombre)">
+        <span class="eyebrow">Erreur 404</span>
+        <h1 id="titre-404" style="font-size:clamp(2rem,5vw,3rem)">Cette page s'est égarée en chemin</h1>
+        <p class="lead">La page demandée n'existe pas ou a été déplacée. Continuons l'exploration, clic par clic.</p>
+        <div class="hero__actions" style="justify-content:center">
+          <a class="btn btn--vert" href="index.html">Retour à l'accueil <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <button class="btn btn--contour" type="button" data-ouvrir-recherche>Rechercher dans le site</button>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grille">
+        <div>
+          <div class="footer-marque">
+            <img src="assets/images/logo.svg" alt="" width="52" height="52">
+            <div><strong>Vert et blanc,<br>clic par clic</strong></div>
+          </div>
+          <p>Découvrir notre histoire, célébrer notre culture, vivre notre francophonie.</p>
+          <img src="assets/images/drapeau-franco-ontarien.svg" alt="Drapeau franco-ontarien" width="96" height="48" style="border-radius:3px">
+        </div>
+        <div>
+          <h2>Rubriques</h2>
+          <ul>
+            <li><a href="histoire.html">Notre histoire</a></li>
+            <li><a href="patrimoine.html">Notre patrimoine</a></li>
+            <li><a href="culture.html">Notre culture vivante</a></li>
+            <li><a href="vivre-en-francais.html">Vivre en français</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Découvrir</h2>
+          <ul>
+            <li><a href="parcours.html">Mon parcours</a></li>
+            <li><a href="quiz.html">Quiz éducatif</a></li>
+            <li><a href="vivre-en-francais.html#cornwall">Cornwall en français</a></li>
+            <li><a href="index.html#objectifs">Objectifs pédagogiques</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Sources</h2>
+          <ul>
+            <li><a href="references.html#bibliographie">Sources et références</a></li>
+            <li><a href="references.html#credits">Crédits photographiques</a></li>
+            <li><a href="references.html#methode">Méthode de vérification</a></li>
+            <li><a href="references.html#avis">Avis important</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bas">
+        <p class="footer-signature mb-0">Réalisé par Étienne Etoka — Collège Boréal — Cours GEN1038 — 2026</p>
+        <p class="mb-0">Vert et blanc, clic par clic · Projet de fin de cours sur la francophonie ontarienne.</p>
+        <p class="footer-avis mb-0">Ce site est un projet éducatif étudiant. Il ne s'agit pas d'un site officiel du gouvernement de l'Ontario, du Collège Boréal ni d'aucun organisme cité. Les photographies proviennent de Wikimedia Commons sous licences libres ; leurs auteurs et licences sont indiqués dans les <a href="references.html#credits">crédits photographiques</a>. Fond cartographique : © contributeurs d'OpenStreetMap.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="retour-haut" type="button" aria-label="Retour en haut de la page" title="Retour en haut"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+</body>
+</html>

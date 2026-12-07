@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="fr-CA" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vert et blanc, clic par clic — La francophonie ontarienne</title>
+  <meta name="description" content="Portail éducatif sur la francophonie ontarienne : histoire, patrimoine, culture vivante et guide pour vivre en français en Ontario, notamment à Cornwall. Projet d'Étienne Etoka, Collège Boréal, GEN1038.">
+  <meta name="author" content="Étienne Etoka">
+  <meta name="keywords" content="francophonie ontarienne, Franco-Ontariens, drapeau franco-ontarien, Cornwall, Collège Boréal, histoire, patrimoine, culture, vivre en français, GEN1038">
+  <meta name="theme-color" content="#0b3d24">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_CA">
+  <meta property="og:site_name" content="Vert et blanc, clic par clic">
+  <meta property="og:title" content="Vert et blanc, clic par clic — La francophonie ontarienne">
+  <meta property="og:description" content="Portail éducatif sur la francophonie ontarienne : histoire, patrimoine, culture vivante et guide pour vivre en français en Ontario, notamment à Cornwall. Projet d'Étienne Etoka, Collège Boréal, GEN1038.">
+  <meta property="og:image" content="https://eyepcos-ui.github.io/vert-et-blanc/assets/images/photos/cornwall-2.jpg">
+  <meta property="og:url" content="https://eyepcos-ui.github.io/vert-et-blanc/">
+  <link rel="canonical" href="https://eyepcos-ui.github.io/vert-et-blanc/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/playfair-display-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/theme-init.js"></script>
+  <script src="assets/js/data/recherche.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="lien-evitement" href="#contenu">Aller au contenu principal</a>
+  <div class="barre-lecture" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="Vert et blanc, clic par clic — Accueil">
+        <img src="assets/images/logo.svg" alt="" width="44" height="44">
+        <span class="brand__texte">
+          <span class="brand__nom">Vert et blanc</span>
+          <span class="brand__sous">clic par clic</span>
+        </span>
+      </a>
+      <nav class="nav" id="navigation" aria-label="Navigation principale">
+        <ul class="nav__liste">
+          <li><a class="nav__lien" href="index.html" aria-current="page">Accueil</a></li>
+          <li><a class="nav__lien" href="histoire.html">Histoire</a></li>
+          <li><a class="nav__lien" href="patrimoine.html">Patrimoine</a></li>
+          <li><a class="nav__lien" href="culture.html">Culture</a></li>
+          <li><a class="nav__lien" href="vivre-en-francais.html">Vivre en français</a></li>
+          <li><a class="nav__lien" href="parcours.html">Mon parcours</a></li>
+          <li><a class="nav__lien" href="quiz.html">Quiz</a></li>
+          <li><a class="nav__lien" href="references.html">Sources</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" type="button" data-ouvrir-recherche aria-label="Rechercher dans le site (raccourci : touche /)" title="Rechercher (/)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
+        <button class="icon-btn theme-toggle" type="button" aria-pressed="false" aria-label="Activer le mode sombre"><svg class="icone-soleil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="icone-lune" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+        <button class="icon-btn nav-toggle" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Ouvrir le menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <dialog class="recherche-dialog" id="recherche" aria-labelledby="recherche-titre">
+    <h2 class="visually-hidden" id="recherche-titre">Rechercher dans le site</h2>
+    <div class="recherche__champ">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <label class="visually-hidden" for="recherche-champ">Mot à rechercher</label>
+      <input id="recherche-champ" type="search" placeholder="Rechercher : Montfort, drapeau, Cornwall…" autocomplete="off" spellcheck="false">
+      <button class="recherche__fermer" type="button" data-fermer>Échap</button>
+    </div>
+    <p class="recherche__aide" id="recherche-aide" aria-live="polite">Tapez au moins deux lettres : par exemple « Montfort », « drapeau » ou « Cornwall ».</p>
+    <div class="recherche__suggestions" role="group" aria-label="Suggestions de recherche">
+      <button class="puce" type="button" data-suggestion="Règlement 17">Règlement 17</button>
+      <button class="puce" type="button" data-suggestion="Cornwall">Cornwall</button>
+      <button class="puce" type="button" data-suggestion="drapeau">Drapeau</button>
+      <button class="puce" type="button" data-suggestion="Montfort">Montfort</button>
+      <button class="puce" type="button" data-suggestion="immigrants">Immigrants</button>
+      <button class="puce" type="button" data-suggestion="école">Écoles</button>
+    </div>
+    <ul class="recherche__resultats" id="recherche-resultats"></ul>
+  </dialog>
+
+  <main id="contenu" tabindex="-1">
+    <section class="hero" aria-labelledby="titre-accueil">
+      <div class="hero__fond"><img src="assets/images/photos/cornwall-2.jpg" alt="Vue aérienne de Cornwall, en Ontario, et du fleuve Saint-Laurent" width="1400" height="1049" fetchpriority="high" decoding="async"></div>
+      <div class="container hero__grille">
+        <div>
+          <p class="hero__eyebrow"><img src="assets/images/drapeau-franco-ontarien.svg" alt="" width="34" height="17">Portail éducatif sur la francophonie ontarienne</p>
+          <h1 id="titre-accueil">Vert et blanc, <em>clic par clic</em></h1>
+          <p class="hero__slogan">Découvrir notre histoire, célébrer notre culture, vivre notre francophonie.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primaire" href="histoire.html">Explorer notre histoire <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn--fantome" href="#rubriques">Découvrir la francophonie</a>
+          </div>
+        </div>
+        <figure class="hero__drapeau">
+          <img src="assets/images/drapeau-franco-ontarien.svg" alt="Drapeau franco-ontarien : une moitié verte avec un lys blanc et une moitié blanche avec un trille vert" width="380" height="190">
+          <figcaption>Le drapeau franco-ontarien, hissé pour la première fois le 25 septembre 1975</figcaption>
+        </figure>
+      </div>
+      <a class="hero__defiler" href="#presentation"><span aria-hidden="true"></span>Défiler</a>
+      <p class="credit-photo">Cornwall (Ontario) — Photo : Hayden Soloviev, CC BY 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Cornwall,_Ontario_2.jpg" rel="noopener">Wikimedia Commons</a></p>
+    </section>
+
+    <section class="section" id="presentation" data-index="Présentation du projet">
+      <div class="container deux-colonnes">
+        <div data-reveal="gauche">
+          <span class="eyebrow">Le projet</span>
+          <h2>Un portail pour comprendre, célébrer et transmettre</h2>
+          <div class="ornement"></div>
+          <p class="lead">« Vert et blanc, clic par clic » est un portail éducatif consacré à la francophonie ontarienne. Il invite chaque visiteur à parcourir, un clic à la fois, plus de quatre siècles d'histoire, de luttes et de créations en français.</p>
+          <p>Le site présente l'histoire des Franco-Ontariens, leur patrimoine, leur culture vivante et les ressources qui permettent de vivre en français aujourd'hui, en particulier à Cornwall. Il s'adresse aux élèves, aux familles, aux nouveaux arrivants et à toute personne curieuse de découvrir cette communauté.</p>
+          <p>Réalisé par <strong>Étienne Etoka</strong> dans le cadre du cours <strong>GEN1038</strong> au <strong>Collège Boréal</strong>, ce projet s'appuie sur des sources officielles et vérifiables, toutes citées dans la page <a href="references.html">Sources et références</a>.</p>
+          <a class="btn btn--contour mt-1" href="parcours.html">Lire « Mon parcours » <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <figure class="image-cadre" data-reveal="droite">
+          <img src="assets/images/photos/cornwall-lamoureux.jpg" alt="Sentier boisé du parc Lamoureux, au bord du fleuve à Cornwall, en automne" width="933" height="1400" loading="lazy" decoding="async">
+          <figcaption>Le parc Lamoureux, sur la rive du Saint-Laurent à Cornwall. Photo : Michel Rathwell, CC BY 2.0, via <a href="https://commons.wikimedia.org/wiki/File:Lamoureux_Park_Walkway_(36431255121).jpg" rel="noopener">Wikimedia Commons</a></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--sombre" id="chiffres" aria-labelledby="titre-chiffres" data-index="Chiffres clés de la francophonie ontarienne">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Chiffres clés</span>
+          <h2 id="titre-chiffres">La francophonie ontarienne en chiffres</h2>
+          <p class="lead">Données officielles du recensement de 2021, selon la définition inclusive de francophone adoptée par le gouvernement de l'Ontario en 2009.</p>
+        </div>
+        <div class="stats">
+          <div class="stat" data-reveal style="--delai:0ms">
+            <span class="stat__nombre" data-count="652540"><span class="valeur">652 540</span></span>
+            <span class="stat__label">francophones vivent en Ontario, soit 30 125 de plus qu'en 2016.</span>
+            <span class="stat__source">Source : <a href="https://www.ontario.ca/fr/page/profil-de-la-population-francophone-de-lontario-2021" rel="noopener">Gouvernement de l'Ontario, 2021</a></span>
+          </div>
+          <div class="stat" data-reveal style="--delai:100ms">
+            <span class="stat__nombre" data-count="4.6" data-decimales="1"><span class="valeur">4,6</span><small> %</small></span>
+            <span class="stat__label">de la population de la province est francophone.</span>
+            <span class="stat__source">Source : <a href="https://www.ontario.ca/fr/page/profil-de-la-population-francophone-de-lontario-2021" rel="noopener">Gouvernement de l'Ontario, 2021</a></span>
+          </div>
+          <div class="stat" data-reveal style="--delai:200ms">
+            <span class="stat__nombre" data-count="44.5" data-decimales="1"><span class="valeur">44,5</span><small> %</small></span>
+            <span class="stat__label">des francophones de l'Ontario vivent dans l'Est de la province, région de Cornwall et d'Ottawa.</span>
+            <span class="stat__source">Source : <a href="https://www.ontario.ca/fr/page/profil-de-la-population-francophone-de-lontario-2021" rel="noopener">Gouvernement de l'Ontario, 2021</a></span>
+          </div>
+          <div class="stat" data-reveal style="--delai:300ms">
+            <span class="stat__nombre" data-count="20.3" data-decimales="1"><span class="valeur">20,3</span><small> %</small></span>
+            <span class="stat__label">des francophones appartiennent à une communauté ethnoculturelle (16 % en 2016).</span>
+            <span class="stat__source">Source : <a href="https://www.ontario.ca/fr/page/profil-de-la-population-francophone-de-lontario-2021" rel="noopener">Gouvernement de l'Ontario, 2021</a></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="rubriques" aria-labelledby="titre-rubriques" data-index="Les quatre rubriques du portail">
+      <div class="container">
+        <div class="section-head section-head--centre" data-reveal>
+          <span class="eyebrow">Explorer</span>
+          <h2 id="titre-rubriques">Quatre rubriques pour découvrir la francophonie</h2>
+          <div class="ornement"></div>
+          <p class="lead">De la Nouvelle-France à aujourd'hui, de Hearst à Cornwall : choisissez votre point de départ.</p>
+        </div>
+        <div class="grille grille--4">
+          <a class="rubrique" href="histoire.html" data-reveal style="--delai:0ms">
+            <img src="assets/images/photos/gardiennes-guigues-1916.jpg" alt="Photographie de 1916 : les sœurs Desloges et les gardiennes de l'École Guigues d'Ottawa" width="900" height="506" loading="lazy" decoding="async">
+            <div class="rubrique__contenu">
+              <span class="rubrique__num">Rubrique 1</span>
+              <h3>Notre histoire</h3>
+              <p>Ligne du temps interactive et grandes figures, du Règlement 17 à SOS Montfort.</p>
+              <span class="rubrique__fleche">Explorer <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </div>
+          </a>
+          <a class="rubrique" href="patrimoine.html" data-reveal style="--delai:100ms">
+            <img src="assets/images/photos/penetanguishene.jpg" alt="La baie de Penetanguishene et ses quais" width="1400" height="1050" loading="lazy" decoding="async">
+            <div class="rubrique__contenu">
+              <span class="rubrique__num">Rubrique 2</span>
+              <h3>Notre patrimoine</h3>
+              <p>Carte interactive des lieux de mémoire, de Cornwall à Hearst, et galerie photo.</p>
+              <span class="rubrique__fleche">Explorer <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </div>
+          </a>
+          <a class="rubrique" href="culture.html" data-reveal style="--delai:200ms">
+            <img src="assets/images/photos/festival-franco-ontarien.jpg" alt="Un guitariste en spectacle au Festival franco-ontarien d'Ottawa" width="830" height="853" loading="lazy" decoding="async">
+            <div class="rubrique__contenu">
+              <span class="rubrique__num">Rubrique 3</span>
+              <h3>Notre culture vivante</h3>
+              <p>Drapeau, musique, littérature, théâtre, festivals et diversité.</p>
+              <span class="rubrique__fleche">Explorer <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </div>
+          </a>
+          <a class="rubrique" href="vivre-en-francais.html" data-reveal style="--delai:300ms">
+            <img src="assets/images/photos/cornwall-marina.jpg" alt="La marina de Cornwall au bord du fleuve Saint-Laurent" width="1400" height="958" loading="lazy" decoding="async">
+            <div class="rubrique__contenu">
+              <span class="rubrique__num">Rubrique 4</span>
+              <h3>Vivre en français</h3>
+              <p>Guide pratique pour les familles et les nouveaux arrivants, à Cornwall et ailleurs.</p>
+              <span class="rubrique__fleche">Explorer <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </div>
+          </a>
+        </div>
+        
+<aside class="saviez-vous" data-reveal aria-label="Le saviez-vous ?">
+  <div class="saviez-vous__icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.1V18h6v-1.2c0-.8.4-1.6 1-2.1A7 7 0 0 0 12 2z"/></svg></div>
+  <div>
+    <h3>Le saviez-vous ? Le 25 septembre</h3>
+    <p>Depuis la <em>Loi de 2010 sur le Jour des Franco-Ontariens et des Franco-Ontariennes</em>, le 25 septembre rappelle le jour où le drapeau franco-ontarien a été hissé pour la première fois, à Sudbury, en 1975. Ce jour-là, écoles, municipalités et organismes de toute la province hissent le vert et blanc.</p>
+    <p class="source">Source : <a href="https://www.ontario.ca/fr/lois/loi/10f04" rel="noopener">Gouvernement de l'Ontario, Lois en ligne</a></p>
+  </div>
+</aside>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="objectifs" aria-labelledby="titre-objectifs" data-index="Objectifs pédagogiques du projet">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Pédagogie</span>
+          <h2 id="titre-objectifs">Les objectifs pédagogiques du projet</h2>
+          <p class="lead">Ce portail a été conçu comme un outil d'apprentissage. Après l'avoir parcouru, le visiteur devrait être capable de :</p>
+        </div>
+        <div class="grille grille--3">
+          <article class="objectif" data-reveal style="--delai:0ms">
+            <div class="objectif__icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14zM4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></div>
+            <h3>Situer l'histoire franco-ontarienne</h3>
+            <p>Reconnaître les grandes étapes de la présence francophone en Ontario, des premiers explorateurs à la francophonie contemporaine.</p>
+          </article>
+          <article class="objectif" data-reveal style="--delai:80ms">
+            <div class="objectif__icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <h3>Valoriser le patrimoine</h3>
+            <p>Identifier des lieux, des symboles et des personnalités qui composent le patrimoine historique et culturel franco-ontarien.</p>
+          </article>
+          <article class="objectif" data-reveal style="--delai:160ms">
+            <div class="objectif__icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></div>
+            <h3>Reconnaître les contributions</h3>
+            <p>Expliquer l'apport des Franco-Ontariens et des immigrants francophones à la société ontarienne.</p>
+          </article>
+          <article class="objectif" data-reveal style="--delai:0ms">
+            <div class="objectif__icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M16.2 7.8l-2.1 6.3-6.3 2.1 2.1-6.3z"/></svg></div>
+            <h3>Faciliter l'intégration</h3>
+            <p>Trouver les services en français utiles aux nouveaux arrivants : éducation, santé, emploi, accueil et vie communautaire.</p>
+          </article>
+          <article class="objectif" data-reveal style="--delai:80ms">
+            <div class="objectif__icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></div>
+            <h3>Transmettre la langue</h3>
+            <p>Comprendre pourquoi et comment transmettre le français aux enfants, à la maison, à l'école et dans la communauté.</p>
+          </article>
+          <article class="objectif" data-reveal style="--delai:160ms">
+            <div class="objectif__icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.6 3.1-6 7-6s7 2.4 7 6"/><circle cx="17.5" cy="9" r="2.5"/><path d="M17 14c2.8.2 5 2 5 5"/></svg></div>
+            <h3>Renforcer l'appartenance</h3>
+            <p>Analyser comment les institutions et les organismes nourrissent l'identité, la solidarité et la vitalité de la communauté.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="cornwall-apercu" aria-labelledby="titre-cornwall" data-index="Cornwall, une ville francophone à découvrir">
+      <div class="container">
+        <div class="cornwall-banniere" data-reveal="zoom">
+          <img src="assets/images/photos/cornwall-marina.jpg" alt="La marina de Cornwall, sur le fleuve Saint-Laurent, par une journée ensoleillée" width="1400" height="958" loading="lazy" decoding="async">
+          <span class="eyebrow">Gros plan</span>
+          <h2 id="titre-cornwall">Cornwall, porte d'entrée de l'Ontario français</h2>
+          <p>Ville la plus à l'est de l'Ontario, sur le fleuve Saint-Laurent, Cornwall est le chef-lieu des Comtés unis de Stormont, Dundas et Glengarry. Écoles de langue française, centre de santé communautaire francophone, point d'accueil pour les nouveaux arrivants : les familles francophones y trouvent des services essentiels dans leur langue.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primaire" href="vivre-en-francais.html#cornwall">Les services à Cornwall <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn--fantome" href="patrimoine.html#lieu-cornwall">Voir sur la carte</a>
+          </div>
+          <p class="legende" style="color:rgb(255 255 255 / .7)">Photo : Michel Rathwell, CC BY 2.0, via <a href="https://commons.wikimedia.org/wiki/File:Marina_200_Cornwall_(36401156632).jpg" rel="noopener">Wikimedia Commons</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt section--motif" id="parcours-apercu" aria-labelledby="titre-parcours" data-index="L'auteur du projet : Étienne Etoka">
+      <div class="container auteur">
+        <figure class="portrait-cadre" data-reveal="gauche">
+          <div class="portrait-cadre__image">
+            <img src="assets/images/personnel/etienne-etoka-portrait-640.jpg" srcset="assets/images/personnel/etienne-etoka-portrait-640.jpg 640w, assets/images/personnel/etienne-etoka-portrait.jpg 1022w" sizes="(max-width: 860px) 80vw, 380px" alt="Portrait d'Étienne Etoka, souriant, en chemise blanche à bordures dorées, sur une plage bordée de palmiers" width="640" height="962" loading="lazy" decoding="async">
+          </div>
+          <figcaption>Des racines camerounaises, un avenir franco-ontarien.</figcaption>
+        </figure>
+        <div class="auteur__texte" data-reveal="droite">
+          <span class="eyebrow">L'auteur du projet</span>
+          <h2 id="titre-parcours">Étienne Etoka</h2>
+          <p class="lead">Étudiant en entrepreneuriat social au Collège Boréal, père de cinq enfants et résident de Cornwall, en Ontario.</p>
+          <blockquote class="citation-perso citation-perso--compacte">
+            <p class="mb-0">Transmettre le français à mes enfants, c'est leur donner une langue, une histoire et une communauté qui les accueillent ici, en Ontario.</p>
+            <footer>— Extrait de « Mon parcours »</footer>
+          </blockquote>
+          <a class="btn btn--vert" href="parcours.html">Découvrir mon parcours <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="quiz-apercu" aria-labelledby="titre-quiz-apercu">
+      <div class="container texte-centre" data-reveal>
+        <span class="eyebrow">Testez vos connaissances</span>
+        <h2 id="titre-quiz-apercu">Êtes-vous incollable sur la francophonie ontarienne ?</h2>
+        <p class="lead">Seize questions, une correction immédiate et votre score final.</p>
+        <a class="btn btn--vert" href="quiz.html">Faire le quiz <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </section>
+
+
+<section class="bande-partage" aria-label="Partager cette page">
+  <div class="container partage">
+    <span class="partage__titre">Partager cette page :</span>
+    <a data-partage="facebook" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8V6.5c0-.8.2-1.3 1.4-1.3H17V2.1C16.6 2 15.5 2 14.3 2 11.8 2 10 3.5 10 6.4V8H7.5v3.5H10V22h4V11.5h2.8L17.2 8H14z"/></svg>Facebook</a>
+    <a data-partage="x" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></svg>X</a>
+    <a data-partage="linkedin" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3V9.5zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4V9.5z"/></svg>LinkedIn</a>
+    <a data-partage="courriel" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>Courriel</a>
+    <button type="button" data-partage="copier"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>Copier le lien</button>
+    <button type="button" data-partage="natif" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>Autres options</button>
+  </div>
+</section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grille">
+        <div>
+          <div class="footer-marque">
+            <img src="assets/images/logo.svg" alt="" width="52" height="52">
+            <div><strong>Vert et blanc,<br>clic par clic</strong></div>
+          </div>
+          <p>Découvrir notre histoire, célébrer notre culture, vivre notre francophonie.</p>
+          <img src="assets/images/drapeau-franco-ontarien.svg" alt="Drapeau franco-ontarien" width="96" height="48" style="border-radius:3px">
+        </div>
+        <div>
+          <h2>Rubriques</h2>
+          <ul>
+            <li><a href="histoire.html">Notre histoire</a></li>
+            <li><a href="patrimoine.html">Notre patrimoine</a></li>
+            <li><a href="culture.html">Notre culture vivante</a></li>
+            <li><a href="vivre-en-francais.html">Vivre en français</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Découvrir</h2>
+          <ul>
+            <li><a href="parcours.html">Mon parcours</a></li>
+            <li><a href="quiz.html">Quiz éducatif</a></li>
+            <li><a href="vivre-en-francais.html#cornwall">Cornwall en français</a></li>
+            <li><a href="index.html#objectifs">Objectifs pédagogiques</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Sources</h2>
+          <ul>
+            <li><a href="references.html#bibliographie">Sources et références</a></li>
+            <li><a href="references.html#credits">Crédits photographiques</a></li>
+            <li><a href="references.html#methode">Méthode de vérification</a></li>
+            <li><a href="references.html#avis">Avis important</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bas">
+        <p class="footer-signature mb-0">Réalisé par Étienne Etoka — Collège Boréal — Cours GEN1038 — 2026</p>
+        <p class="mb-0">Vert et blanc, clic par clic · Projet de fin de cours sur la francophonie ontarienne.</p>
+        <p class="footer-avis mb-0">Ce site est un projet éducatif étudiant. Il ne s'agit pas d'un site officiel du gouvernement de l'Ontario, du Collège Boréal ni d'aucun organisme cité. Les photographies proviennent de Wikimedia Commons sous licences libres ; leurs auteurs et licences sont indiqués dans les <a href="references.html#credits">crédits photographiques</a>. Fond cartographique : © contributeurs d'OpenStreetMap.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="retour-haut" type="button" aria-label="Retour en haut de la page" title="Retour en haut"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="lt">
+  <title id="lt">Logo Vert et blanc, clic par clic</title>
+  <defs><clipPath id="c"><circle cx="32" cy="32" r="30"/></clipPath></defs>
+  <g clip-path="url(#c)">
+    <rect width="64" height="64" fill="#FFFFFF"/>
+    <path d="M0 0H64L0 64Z" fill="#00843D"/>
+  </g>
+  <circle cx="32" cy="32" r="30" fill="none" stroke="#C9A227" stroke-width="2.5"/>
+  <g fill="#FFFFFF" transform="translate(7 6) scale(.3)">
+      <path d="M50 4C59 15 65 28 61 42 59 49 54 53 50 58 46 53 41 49 39 42 35 28 41 15 50 4Z"/>
+      <path d="M44 57C41 44 35 32 25 29 15 26 9 36 14 45 16 49 21 49 22 45 20 41 23 37 27 38 34 40 37 50 38 59Z"/>
+      <path d="M56 57C59 44 65 32 75 29 85 26 91 36 86 45 84 49 79 49 78 45 80 41 77 37 73 38 66 40 63 50 62 59Z"/>
+      <rect x="31" y="57" width="38" height="7" rx="2.5"/>
+      <path d="M42 64C39 72 33 77 25 79 34 84 43 79 46 71L50 86 54 71C57 79 66 84 75 79 67 77 61 72 58 64Z"/>
+    </g>
+  <g fill="none" stroke="#00843D" stroke-width="5" stroke-linejoin="round" transform="translate(30 30) scale(.27)">
+    <path d="M50 50C39 38 39 18 50 9 61 18 61 38 50 50Z"/>
+    <path d="M50 50C39 38 39 18 50 9 61 18 61 38 50 50Z" transform="rotate(120 50 50)"/>
+    <path d="M50 50C39 38 39 18 50 9 61 18 61 38 50 50Z" transform="rotate(240 50 50)"/>
+  </g>
+  <path d="M38 37l0 17 4.2-4.2 3 6.6 3-1.4-3-6.4 6-.4Z" fill="#C9A227" stroke="#0B3D24" stroke-width="1.6" stroke-linejoin="round"/>
+</svg>

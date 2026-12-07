@@ -1,0 +1,27 @@
+# ---------------------------------------------------------------
+# Vie privée : ne jamais publier les photographies personnelles originales.
+# Seules les versions anonymisées et sans métadonnées de
+# assets/images/personnel/ sont publiables.
+# ---------------------------------------------------------------
+originaux/
+photos-originales/
+*-original.*
+*.heic
+*.HEIC
+*.webp
+*.raw
+*.psd
+
+# Fichiers sensibles ou inutiles
+.env
+.env.*
+*.key
+*.pem
+node_modules/
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Guide de présentation orale : reste privé
+PRESENTATION.md

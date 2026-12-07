@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="fr-CA" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mon projet et mes apprentissages — Vert et blanc, clic par clic</title>
+  <meta name="description" content="La démarche du projet « Vert et blanc, clic par clic » d'Étienne Parfait Etoka Yana (Collège Boréal, GEN1038) : objectifs, étapes de réalisation, difficultés, solutions et bilan des apprentissages.">
+  <meta name="author" content="Étienne Etoka">
+  <meta name="keywords" content="francophonie ontarienne, Franco-Ontariens, drapeau franco-ontarien, Cornwall, Collège Boréal, histoire, patrimoine, culture, vivre en français, GEN1038">
+  <meta name="theme-color" content="#0b3d24">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_CA">
+  <meta property="og:site_name" content="Vert et blanc, clic par clic">
+  <meta property="og:title" content="Mon projet et mes apprentissages — Vert et blanc, clic par clic">
+  <meta property="og:description" content="La démarche du projet « Vert et blanc, clic par clic » d'Étienne Parfait Etoka Yana (Collège Boréal, GEN1038) : objectifs, étapes de réalisation, difficultés, solutions et bilan des apprentissages.">
+  <meta property="og:image" content="https://eyepcos-ui.github.io/vert-et-blanc/assets/images/photos/livres-uof.jpg">
+  <meta property="og:url" content="https://eyepcos-ui.github.io/vert-et-blanc/projet.html">
+  <link rel="canonical" href="https://eyepcos-ui.github.io/vert-et-blanc/projet.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/playfair-display-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/theme-init.js"></script>
+  <script src="assets/js/data/recherche.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="lien-evitement" href="#contenu">Aller au contenu principal</a>
+  <div class="barre-lecture" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="Vert et blanc, clic par clic — Accueil">
+        <img src="assets/images/logo.svg" alt="" width="44" height="44">
+        <span class="brand__texte">
+          <span class="brand__nom">Vert et blanc</span>
+          <span class="brand__sous">clic par clic</span>
+        </span>
+      </a>
+      <nav class="nav" id="navigation" aria-label="Navigation principale">
+        <ul class="nav__liste">
+          <li><a class="nav__lien" href="index.html">Accueil</a></li>
+          <li><a class="nav__lien" href="histoire.html">Histoire</a></li>
+          <li><a class="nav__lien" href="patrimoine.html">Patrimoine</a></li>
+          <li><a class="nav__lien" href="culture.html">Culture</a></li>
+          <li><a class="nav__lien" href="vivre-en-francais.html">Vivre en français</a></li>
+          <li><a class="nav__lien" href="parcours.html">Mon parcours</a></li>
+          <li><a class="nav__lien" href="projet.html" aria-current="page">Mon projet</a></li>
+          <li><a class="nav__lien" href="quiz.html">Quiz</a></li>
+          <li><a class="nav__lien" href="references.html">Sources</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" type="button" data-ouvrir-recherche aria-label="Rechercher dans le site (raccourci : touche /)" title="Rechercher (/)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
+        <button class="icon-btn theme-toggle" type="button" aria-pressed="false" aria-label="Activer le mode sombre"><svg class="icone-soleil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="icone-lune" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+        <button class="icon-btn nav-toggle" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Ouvrir le menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <dialog class="recherche-dialog" id="recherche" aria-labelledby="recherche-titre">
+    <h2 class="visually-hidden" id="recherche-titre">Rechercher dans le site</h2>
+    <div class="recherche__champ">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <label class="visually-hidden" for="recherche-champ">Mot à rechercher</label>
+      <input id="recherche-champ" type="search" placeholder="Rechercher : Montfort, drapeau, Cornwall…" autocomplete="off" spellcheck="false">
+      <button class="recherche__fermer" type="button" data-fermer>Échap</button>
+    </div>
+    <p class="recherche__aide" id="recherche-aide" aria-live="polite">Tapez au moins deux lettres : par exemple « Montfort », « drapeau » ou « Cornwall ».</p>
+    <div class="recherche__suggestions" role="group" aria-label="Suggestions de recherche">
+      <button class="puce" type="button" data-suggestion="Règlement 17">Règlement 17</button>
+      <button class="puce" type="button" data-suggestion="Cornwall">Cornwall</button>
+      <button class="puce" type="button" data-suggestion="drapeau">Drapeau</button>
+      <button class="puce" type="button" data-suggestion="Montfort">Montfort</button>
+      <button class="puce" type="button" data-suggestion="immigrants">Immigrants</button>
+      <button class="puce" type="button" data-suggestion="école">Écoles</button>
+    </div>
+    <ul class="recherche__resultats" id="recherche-resultats"></ul>
+  </dialog>
+
+  <main id="contenu" tabindex="-1">
+    <section class="page-hero">
+      <div class="page-hero__fond"><img src="assets/images/photos/livres-uof.jpg" alt="Livres en français sur les rayons d'une bibliothèque universitaire" width="838" height="838" fetchpriority="high" decoding="async"></div>
+      <div class="container">
+        <nav class="fil-ariane" aria-label="Fil d'Ariane"><ol><li><a href="index.html">Accueil</a></li><li aria-current="page">Mon projet et mes apprentissages</li></ol></nav>
+        <span class="page-hero__numero">Démarche du projet</span>
+        <h1>Mon projet et mes apprentissages</h1>
+        <p>Comment ce portail a été conçu, réalisé et vérifié, ce que j'ai appris et ce qu'il reste à améliorer.</p>
+      </div>
+      <p class="credit-photo">Bibliothèque de l'UOF — Photo : Al12si, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Livres_dans_la_biblioth%C3%A8que_de_l%27UOF.jpg" rel="noopener">Wikimedia Commons</a></p>
+    </section>
+
+    <!--
+      NOTE POUR L'AUTEUR : cette page présente la démarche réelle du projet. Les étapes et les difficultés décrites
+      sont celles qui se sont réellement produites pendant la réalisation. Les passages marqués « à valider par l'auteur »
+      ou « à compléter par l'auteur » doivent être relus, personnalisés ou complétés avant la remise.
+      Aucune date d'échéance n'a été inventée : les dates viennent de la proposition (30 septembre 2026) et du plan d'action (22 octobre 2026).
+      Confidentialité : le nom de l'école des enfants et le nom de l'enseignante, présents dans ces documents, ne sont pas publiés.
+    -->
+
+    <section class="section" id="fiche-projet" aria-labelledby="titre-fiche" data-index="Fiche du projet : titre, auteur, description">
+      <div class="container container--moyen">
+        <div class="fiche-projet" data-reveal>
+          <div class="fiche-projet__tete">
+            <img src="assets/images/logo.svg" alt="" width="72" height="72">
+            <div>
+              <span class="eyebrow">Fiche du projet</span>
+              <h2 id="titre-fiche">Vert et blanc, clic par clic</h2>
+            </div>
+          </div>
+          <dl class="fiche-projet__infos">
+            <div><dt>Auteur</dt><dd>Étienne Parfait Etoka Yana</dd></div>
+            <div><dt>Établissement</dt><dd>Collège Boréal</dd></div>
+            <div><dt>Cours</dt><dd>GEN1038 – Culture franco-ontarienne</dd></div>
+            <div><dt>Année</dt><dd>2026</dd></div>
+            <div><dt>Type de production</dt><dd>Site Web éducatif et interactif</dd></div>
+            <div><dt>Adresse publique</dt><dd><a href="https://eyepcos-ui.github.io/vert-et-blanc/" rel="noopener">eyepcos-ui.github.io/vert-et-blanc</a></dd></div>
+          </dl>
+          <h3>Description globale</h3>
+          <p class="mb-0">« Vert et blanc, clic par clic » est un portail éducatif sur la francophonie ontarienne. Il fait découvrir l'histoire des Franco-Ontariens et les personnes qui l'ont marquée, le patrimoine (carte interactive), la culture vivante et ses symboles, ainsi que les institutions qui permettent de vivre en français, avec une attention particulière à Cornwall, la ville où je vis. Il relie ces connaissances à mon parcours de nouvel arrivant originaire du Cameroun et de père de famille.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="proposition" aria-labelledby="titre-proposition" data-index="Proposition de projet (30 septembre 2026)">
+      <div class="container container--moyen">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Réalisation concrète — 1re partie</span>
+          <h2 id="titre-proposition">Ma proposition de projet</h2>
+          <p class="lead">Remise le 30 septembre 2026. Extraits de mon document original.</p>
+        </div>
+        <blockquote class="citation-perso citation-perso--compacte" data-reveal>
+          <p class="mb-0">Je propose de concevoir et de mettre en ligne un site web interactif qui fait découvrir l'histoire et les contributions de la communauté franco-ontarienne. Informaticien de formation, je souhaite mettre mes compétences techniques au service de ce que j'apprends dans le cours.</p>
+          <footer>— Proposition de projet, section a) « Description globale du projet »</footer>
+        </blockquote>
+        <div class="grille grille--2 mt-2">
+          <article class="carte rubrique-mini" data-reveal>
+            <strong>Les quatre volets prévus</strong>
+            <span>Une ligne du temps interactive ; une carte des lieux marquants ; « Culture vivante », avec pour chaque fiche une chronique « Mon regard » ; « Vivre en français au quotidien », avec mon analyse de l'importance des institutions.</span>
+          </article>
+          <article class="carte rubrique-mini" data-reveal style="--delai:100ms">
+            <strong>Comment le projet célèbre la culture</strong>
+            <span>Sur trois plans : illustrer l'histoire et ses personnages (contributions linguistique, culturelle et politique), raconter et partager mon appréciation de la culture, et poser un jugement éclairé sur les services et institutions.</span>
+          </article>
+          <article class="carte rubrique-mini" data-reveal>
+            <strong>Production remise pour l'évaluation</strong>
+            <span>Le lien vers le site en ligne, un document de présentation (Word) avec captures d'écran, explication des choix et liste des sources, et le code source du site.</span>
+          </article>
+          <article class="carte rubrique-mini" data-reveal style="--delai:100ms">
+            <strong>Ce qui a été réalisé</strong>
+            <span>Les quatre volets existent : <a href="histoire.html">Histoire</a>, <a href="patrimoine.html">Patrimoine</a>, <a href="culture.html">Culture</a> et <a href="vivre-en-francais.html">Vivre en français</a>. Le site a été enrichi d'une page « Mon parcours », d'un quiz et de la présente page.</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="plan-action" aria-labelledby="titre-plan" data-index="Plan d'action (22 octobre 2026) : étapes et échéancier">
+      <div class="container container--moyen">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Réalisation concrète — 2e partie</span>
+          <h2 id="titre-plan">Mon plan d'action</h2>
+          <p class="lead">Remis le 22 octobre 2026. Date limite de remise du projet final : 16 décembre 2026.</p>
+        </div>
+        <blockquote class="citation-perso citation-perso--compacte" data-reveal>
+          <p class="mb-0">Je veux donc créer un site web interactif qui rassemble ce que j'aurais aimé savoir dès mes premières semaines ici : d'où vient la communauté franco-ontarienne, ce qui la fait vivre aujourd'hui et où trouver des services en français.</p>
+          <footer>— Plan d'action, « Mon objectif »</footer>
+        </blockquote>
+        <div class="table-scroll mt-2" data-reveal>
+          <table class="tableau-difficultes">
+            <caption class="visually-hidden">Les cinq étapes du plan d'action, avec la période prévue et le résultat attendu</caption>
+            <thead><tr><th scope="col">Étape</th><th scope="col">Période prévue</th><th scope="col">Résultat attendu</th></tr></thead>
+            <tbody>
+              <tr><td>1. Faire les recherches</td><td>23 octobre au 2 novembre 2026</td><td>La liste des sujets retenus et des sources consultées.</td></tr>
+              <tr><td>2. Préparer la structure et l'apparence du site</td><td>3 au 10 novembre 2026</td><td>Le plan des pages et une première maquette du site.</td></tr>
+              <tr><td>3. Rédiger les textes et choisir les illustrations</td><td>11 au 22 novembre 2026</td><td>Les textes rédigés, les images choisies et leurs références.</td></tr>
+              <tr><td>4. Programmer le site et faire les vérifications</td><td>23 novembre au 8 décembre 2026</td><td>Un site qui fonctionne et que tout le monde peut consulter.</td></tr>
+              <tr><td>5. Mettre le site en ligne et préparer la remise finale</td><td>9 au 16 décembre 2026</td><td>Le lien du site, le document de présentation et le code source.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="dossier-lien mt-2" data-reveal>
+          <p><strong>Écarts entre le plan et la réalisation :</strong></p>
+          <ul class="liste-coches mb-0">
+            <li>Le site a été mis en ligne sur GitHub Pages le 6 décembre 2026, avant la période prévue pour l'étape 5.</li>
+            <li>Le volet « Culture vivante » a été élargi au théâtre et aux arts visuels, et l'analyse des institutions couvre huit institutions et organismes.</li>
+          </ul>
+        </div>
+        <blockquote class="citation-perso citation-perso--compacte mt-2" data-reveal>
+          <p class="mb-0">Le titre du cours parle d'« une place à prendre » : ce site, c'est ma façon de la prendre, clic par clic.</p>
+          <footer>— Plan d'action, « Pour terminer »</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="section" id="objectifs-projet" aria-labelledby="titre-obj-projet" data-index="Objectifs culturels et contribution du projet">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Intentions</span>
+          <h2 id="titre-obj-projet">Objectifs culturels et contribution</h2>
+        </div>
+        <div class="deux-colonnes deux-colonnes--haut">
+          <div data-reveal="gauche">
+            <h3>Objectifs culturels</h3>
+            <ul class="liste-coches">
+              <li>Faire connaître les grands moments de l'histoire franco-ontarienne et les personnes qui les ont portés.</li>
+              <li>Expliquer le sens des symboles : drapeau, lys, trille, couleurs, hymne « Notre place » et 25 septembre.</li>
+              <li>Présenter la culture vivante : musique, littérature, théâtre, cinéma, arts visuels, festivals, valeurs et traditions.</li>
+              <li>Analyser le rôle des institutions dans la préservation du français.</li>
+              <li>Montrer la place des immigrants francophones dans la francophonie ontarienne d'aujourd'hui.</li>
+            </ul>
+          </div>
+          <div data-reveal="droite">
+            <h3>Contribution à la francophonie ontarienne</h3>
+            <p>Le portail rassemble en un seul endroit, en français et avec des sources vérifiables, des informations souvent dispersées. Il s'adresse aux élèves, aux familles et aux nouveaux arrivants, en particulier dans la région de Cornwall : l'annuaire filtrable et la section « Vivre en français » les orientent vers les écoles, les services de santé et les organismes d'accueil.</p>
+            <p class="mb-0">Il est gratuit, accessible sur téléphone et en ligne. Il peut servir de point de départ à d'autres personnes qui veulent découvrir l'Ontario français.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="production" aria-labelledby="titre-production" data-index="Description de la production finale">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Production finale</span>
+          <h2 id="titre-production">Ce que contient le site</h2>
+        </div>
+        <div class="grille grille--3">
+          <a class="carte rubrique-mini" href="histoire.html" data-reveal><strong>Notre histoire</strong><span>Ligne du temps interactive, quatre dossiers d'analyse (Règlement 17, Penetanguishene, Montfort, jeudi noir) et quatre biographies.</span></a>
+          <a class="carte rubrique-mini" href="patrimoine.html" data-reveal style="--delai:80ms"><strong>Notre patrimoine</strong><span>Carte interactive de 14 lieux, avec carte de secours hors ligne, et galerie de photos.</span></a>
+          <a class="carte rubrique-mini" href="culture.html" data-reveal style="--delai:160ms"><strong>Notre culture vivante</strong><span>Six symboles, sept dimensions culturelles, dix fiches interactives et la chronique « Mon regard ».</span></a>
+          <a class="carte rubrique-mini" href="vivre-en-francais.html" data-reveal><strong>Vivre en français</strong><span>Droits, gros plan sur Cornwall, analyse de huit institutions et organismes, et annuaire filtrable de 33 organismes.</span></a>
+          <a class="carte rubrique-mini" href="parcours.html" data-reveal style="--delai:80ms"><strong>Mon parcours</strong><span>Mon témoignage, du Cameroun à Cornwall, et la transmission du français.</span></a>
+          <a class="carte rubrique-mini" href="quiz.html" data-reveal style="--delai:160ms"><strong>Quiz</strong><span>Questions corrigées automatiquement, avec explications et sources.</span></a>
+        </div>
+        <p class="mt-2 texte-centre">Fonctions transversales : moteur de recherche interne, mode clair et sombre, menu adapté au téléphone, boutons de partage, encadrés « Le saviez-vous ? », page des sources et des crédits.</p>
+      </div>
+    </section>
+
+    <section class="section" id="etapes-realisation" aria-labelledby="titre-etapes-real" data-index="Étapes de réalisation du projet">
+      <div class="container container--moyen">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Démarche</span>
+          <h2 id="titre-etapes-real">Les étapes de réalisation</h2>
+          <p class="lead">Les étapes ci-dessous sont celles qui ont réellement eu lieu.</p>
+        </div>
+        <ol class="etapes-projet">
+          <li data-reveal><h3>Proposer le projet et planifier</h3><p>J'ai remis ma proposition de projet le 30 septembre 2026, puis mon plan d'action le 22 octobre 2026 (voir ci-dessus).</p></li>
+          <li data-reveal><h3>Définir le projet</h3><p>J'ai défini le cahier des charges : titre, public visé, quatre rubriques, place de Cornwall et de mon parcours, exigences de rigueur (ne rien inventer, citer les sources) et de confidentialité.</p></li>
+          <li data-reveal><h3>Faire les choix de départ</h3><p>J'ai choisi d'utiliser des photographies libres de droits de Wikimedia Commons et de limiter les textes personnels aux faits que j'ai fournis.</p></li>
+          <li data-reveal><h3>Rechercher et vérifier l'information</h3><p>Les faits ont été recherchés et recoupés dans des sources institutionnelles (gouvernement de l'Ontario, lois, Encyclopédie canadienne, Dictionnaire biographique du Canada, Fiducie du patrimoine ontarien, médias reconnus). Les informations incertaines ont été signalées ou retirées.</p></li>
+          <li data-reveal><h3>Concevoir et développer le site</h3><p>Le site a été construit en HTML, CSS et JavaScript, sans CMS, avec une carte interactive, une ligne du temps, un quiz et un moteur de recherche. J'ai donné les orientations et demandé les améliorations successives.</p></li>
+          <li data-reveal><h3>Intégrer mes photographies</h3><p>J'ai fourni mon portrait et une image familiale dont les visages avaient déjà été floutés. J'ai fixé les règles de confidentialité : aucune photo originale, aucun nom ni renseignement sur mes enfants, suppression des métadonnées.</p></li>
+          <li data-reveal><h3>Tester</h3><p>Des tests automatisés ont vérifié les pages, les liens, les images, l'accessibilité et l'affichage sur ordinateur et téléphone ; les erreurs détectées ont été corrigées.</p></li>
+          <li data-reveal><h3>Publier</h3><p>Après avoir approuvé la liste des fichiers rendus publics, je me suis connecté à mon compte GitHub ; le site a été publié gratuitement sur GitHub Pages le 6 décembre 2026.</p></li>
+          <li data-reveal><h3>Améliorer selon les critères du cours</h3><p>Le site a ensuite été enrichi pour répondre aux critères d'évaluation du cours GEN1038 : dossiers historiques, dimensions culturelles, symboles, analyse des institutions et cette page de démarche.</p></li>
+        </ol>
+        <p class="mt-2 texte-centre">Les dates prévues de chaque étape figurent dans <a href="#plan-action">mon plan d'action</a>.</p>
+      </div>
+    </section>
+
+    <section class="section" id="difficultes" aria-labelledby="titre-difficultes" data-index="Difficultés rencontrées et solutions">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Obstacles et solutions</span>
+          <h2 id="titre-difficultes">Les difficultés réellement rencontrées</h2>
+        </div>
+        <div class="table-scroll" data-reveal>
+          <table class="tableau-difficultes">
+            <caption class="visually-hidden">Difficultés rencontrées pendant le projet et solutions apportées</caption>
+            <thead><tr><th scope="col">Difficulté</th><th scope="col">Solution apportée</th></tr></thead>
+            <tbody>
+              <tr><td>Certaines sources se contredisent ou restent vagues (par exemple sur l'année d'études de Michel Dupuis en 1975 ou sur les détails de la crise de Penetanguishene).</td><td>Recouper plusieurs sources, retenir seulement les faits confirmés et signaler les divergences dans la section « Informations à nuancer » de la page Sources.</td></tr>
+              <tr><td>Aucun portrait libre de droits n'existe pour plusieurs personnages historiques.</td><td>Utiliser des illustrations sobres (initiales) plutôt qu'une image non autorisée, et l'indiquer clairement.</td></tr>
+              <tr><td>Peu de sources accessibles sur le cinéma franco-ontarien.</td><td>Présenter des exemples précis tirés de l'ONF et de médias reconnus (ONFR, Le Droit), en citant chaque source.</td></tr>
+              <tr><td>La carte interactive dépend d'Internet.</td><td>Ajouter une carte simplifiée de l'Ontario qui s'affiche automatiquement sans connexion.</td></tr>
+              <tr><td>Protéger la vie privée de ma famille tout en illustrant mon parcours.</td><td>Utiliser uniquement une image déjà anonymisée, supprimer les métadonnées (dont la position GPS) et n'ajouter aucun renseignement sur mes enfants.</td></tr>
+              <tr><td>Le texte doré devenait illisible en mode sombre.</td><td>Créer une couleur dédiée au texte sur fond foncé et vérifier les contrastes avec un outil d'accessibilité.</td></tr>
+              <tr><td>À la publication, GitHub distingue les majuscules dans les noms de fichiers, contrairement à Windows.</td><td>Vérifier automatiquement tous les chemins de fichiers avant l'envoi et adapter la page « introuvable ».</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt section--motif" id="apprentissages" aria-labelledby="titre-apprentissages" data-index="Bilan des apprentissages et conclusion personnelle">
+      <div class="container container--moyen">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Bilan</span>
+          <h2 id="titre-apprentissages">Ce que j'ai appris</h2>
+        </div>
+        <!-- Bilan et conclusion validés par l'auteur le 6 décembre 2026. -->
+        <div class="grille grille--2">
+          <article class="appreciation appreciation--carte" data-reveal>
+            <p class="appreciation__titre">Sur la culture franco-ontarienne</p>
+            <p class="mb-0">J'ai compris que l'histoire franco-ontarienne est une suite de luttes pour des institutions : l'école avec le Règlement 17 et Penetanguishene, l'hôpital avec Montfort, l'université avec le jeudi noir. J'ai aussi découvert une culture créative, née en grande partie à Sudbury dans les années 1970, et des symboles qui permettent à chacun, d'où qu'il vienne, de dire « nous ».</p>
+          </article>
+          <article class="appreciation appreciation--carte" data-reveal style="--delai:100ms">
+            <p class="appreciation__titre">Sur la démarche</p>
+            <p class="mb-0">J'ai appris à vérifier une information avant de la publier, à citer mes sources, à respecter les droits d'auteur des images et à protéger la vie privée de ma famille.</p>
+          </article>
+        </div>
+        <div class="appreciation mt-2" data-reveal>
+          <p class="appreciation__titre">Conclusion personnelle</p>
+          <p class="mb-0">Ce projet m'a permis de passer du statut de nouvel arrivant qui découvre la francophonie ontarienne à celui de quelqu'un qui peut l'expliquer et la transmettre. Je souhaite que mes enfants grandissent en sachant que le français qu'ils parlent a, ici, une histoire, des institutions et une communauté qui les accueillent.</p>
+        </div>
+        <div class="texte-centre mt-2" data-reveal>
+          <a class="btn btn--vert" href="references.html">Voir les sources et références <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+
+<section class="bande-partage" aria-label="Partager cette page">
+  <div class="container partage">
+    <span class="partage__titre">Partager cette page :</span>
+    <a data-partage="facebook" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8V6.5c0-.8.2-1.3 1.4-1.3H17V2.1C16.6 2 15.5 2 14.3 2 11.8 2 10 3.5 10 6.4V8H7.5v3.5H10V22h4V11.5h2.8L17.2 8H14z"/></svg>Facebook</a>
+    <a data-partage="x" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></svg>X</a>
+    <a data-partage="linkedin" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3V9.5zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4V9.5z"/></svg>LinkedIn</a>
+    <a data-partage="courriel" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>Courriel</a>
+    <button type="button" data-partage="copier"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>Copier le lien</button>
+    <button type="button" data-partage="natif" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>Autres options</button>
+  </div>
+</section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grille">
+        <div>
+          <div class="footer-marque">
+            <img src="assets/images/logo.svg" alt="" width="52" height="52">
+            <div><strong>Vert et blanc,<br>clic par clic</strong></div>
+          </div>
+          <p>Découvrir notre histoire, célébrer notre culture, vivre notre francophonie.</p>
+          <img src="assets/images/drapeau-franco-ontarien.svg" alt="Drapeau franco-ontarien" width="96" height="48" style="border-radius:3px">
+        </div>
+        <div>
+          <h2>Rubriques</h2>
+          <ul>
+            <li><a href="histoire.html">Notre histoire</a></li>
+            <li><a href="patrimoine.html">Notre patrimoine</a></li>
+            <li><a href="culture.html">Notre culture vivante</a></li>
+            <li><a href="vivre-en-francais.html">Vivre en français</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Découvrir</h2>
+          <ul>
+            <li><a href="parcours.html">Mon parcours</a></li>
+            <li><a href="projet.html">Mon projet et mes apprentissages</a></li>
+            <li><a href="quiz.html">Quiz éducatif</a></li>
+            <li><a href="vivre-en-francais.html#cornwall">Cornwall en français</a></li>
+            <li><a href="index.html#objectifs">Objectifs pédagogiques</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Sources</h2>
+          <ul>
+            <li><a href="references.html#bibliographie">Sources et références</a></li>
+            <li><a href="references.html#credits">Crédits photographiques</a></li>
+            <li><a href="references.html#methode">Méthode de vérification</a></li>
+            <li><a href="references.html#avis">Avis important</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bas">
+        <p class="footer-signature mb-0">Réalisé par Étienne Etoka — Collège Boréal — Cours GEN1038 — 2026</p>
+        <p class="mb-0">Vert et blanc, clic par clic · Projet de fin de cours sur la francophonie ontarienne.</p>
+        <p class="footer-avis mb-0">Ce site est un projet éducatif étudiant. Il ne s'agit pas d'un site officiel du gouvernement de l'Ontario, du Collège Boréal ni d'aucun organisme cité. Les photographies de lieux proviennent de Wikimedia Commons sous licences libres ; les photographies personnelles appartiennent à l'auteur. Auteurs et licences sont indiqués dans les <a href="references.html#credits">crédits photographiques</a>. Fond cartographique : © contributeurs d'OpenStreetMap.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="retour-haut" type="button" aria-label="Retour en haut de la page" title="Retour en haut"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+</body>
+</html>

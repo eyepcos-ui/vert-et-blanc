@@ -17,12 +17,13 @@ Découvrir notre histoire, célébrer notre culture, vivre notre francophonie.
 | Page | Contenu |
 |---|---|
 | `index.html` | Accueil : bannière, drapeau, chiffres clés vérifiés, 4 rubriques, objectifs pédagogiques, Cornwall, extrait de « Mon parcours » |
-| `histoire.html` | **Rubrique 1** : ligne du temps interactive (12 événements, filtres par période) et 4 fiches biographiques |
+| `histoire.html` | **Rubrique 1** : ligne du temps interactive (14 événements, filtres par période), 4 dossiers d'analyse (Règlement 17, Penetanguishene, Montfort, jeudi noir) et 4 fiches biographiques avec leurs contributions |
 | `patrimoine.html` | **Rubrique 2** : carte interactive (14 lieux), lieux de mémoire, galerie photo avec visionneuse |
-| `culture.html` | **Rubrique 3** : drapeau et symboles, 10 fiches culturelles, influence des institutions, chronique « Mon regard » |
-| `vivre-en-francais.html` | **Rubrique 4** : droits, gros plan sur Cornwall, 6 étapes pour les nouveaux arrivants, annuaire filtrable de 33 organismes |
+| `culture.html` | **Rubrique 3** : six symboles expliqués (drapeau, lys, trille, couleurs, hymne « Notre place », 25 septembre), sept dimensions culturelles avec appréciations, 10 fiches culturelles, influence des institutions, chronique « Mon regard » |
+| `vivre-en-francais.html` | **Rubrique 4** : droits, gros plan sur Cornwall (quatre piliers de l'intégration, réflexion personnelle), 6 étapes pour les nouveaux arrivants, analyse de huit institutions et organismes, annuaire filtrable de 33 organismes |
 | `parcours.html` | « Mon parcours dans la francophonie ontarienne » : portrait de l'auteur, texte personnel, section « Une famille, deux cultures, une langue en partage » (image anonymisée), signature |
-| `quiz.html` | Quiz de 16 questions : correction automatique, barre de progression, score final |
+| `quiz.html` | Quiz de 19 questions : correction automatique, barre de progression, score final |
+| `projet.html` | « Mon projet et mes apprentissages » : fiche du projet, objectifs, étapes réelles, difficultés et solutions, bilan (passages à valider par l'auteur) |
 | `references.html` | Bibliographie, crédits photographiques, méthode de vérification, avis |
 | `404.html` | Page « introuvable » (utilisée par GitHub Pages) |
 
@@ -98,7 +99,7 @@ Dans Chrome ou Edge, appuyez sur **F12**, puis sur l'icône de téléphone/table
 - **Les questions du quiz** : `assets/js/data/quiz.js` (chaque question a ses options, le numéro de la bonne réponse — 0 pour la première —, une explication et une source).
 - **Les lieux de la carte** : `assets/js/data/lieux.js` (nom, coordonnées, photo, description, importance).
 - **Les couleurs** : début de `assets/css/style.css` (section « Variables »).
-- **Le menu et le pied de page** sont répétés dans chaque page : si vous les modifiez, faites la même modification dans les 9 pages (astuce : **Ctrl + Maj + H** dans VS Code pour remplacer dans tous les fichiers).
+- **Le menu et le pied de page** sont répétés dans chaque page : si vous les modifiez, faites la même modification dans les 10 pages (astuce : **Ctrl + Maj + H** dans VS Code pour remplacer dans tous les fichiers).
 - **Votre texte personnel** : dans `parcours.html` et dans la chronique « Mon regard » de `culture.html`, des commentaires `[À COMPLÉTER]` (invisibles sur le site) indiquent où vous pouvez ajouter vos propres souvenirs. Rien n'a été inventé : le texte repose uniquement sur les faits que vous avez fournis.
 - **Ajouter une photo** : placez-la dans `assets/images/photos/`, puis ajoutez son auteur et sa licence dans le tableau des crédits de `references.html`.
 
@@ -138,7 +139,7 @@ Avant `git commit`, la commande `git status` affiche la liste des fichiers qui s
 ## 6. Sources, crédits et licences
 
 - Toutes les **sources** sont listées dans `references.html` (gouvernement de l'Ontario, lois de l'Ontario, Encyclopédie canadienne, Dictionnaire biographique du Canada, Fiducie du patrimoine ontarien, Université Laval, Université d'Ottawa, organismes franco-ontariens).
-- Les **26 photographies** proviennent de Wikimedia Commons, sous licences CC BY, CC BY-SA, CC0 ou domaine public. Auteur, licence et lien d'origine de chacune figurent dans `references.html#credits`. Elles ont seulement été redimensionnées.
+- Les **31 photographies** de lieux et d'événements proviennent de Wikimedia Commons, sous licences CC BY, CC BY-SA, CC0 ou domaine public. Auteur, licence et lien d'origine de chacune figurent dans `references.html#credits`. Elles ont seulement été redimensionnées.
 - **Logo, illustration du drapeau, icônes et motif lys/trille** : créations originales en SVG.
 - **Photographies personnelles** (`assets/images/personnel/`) : © Étienne Etoka, tous droits réservés. L'image familiale est une version **déjà anonymisée** (visages floutés directement dans l'image, et non par CSS ou JavaScript). Les métadonnées (appareil, date, GPS) ont été supprimées. Aucun nom, date de naissance, adresse ni école des enfants n'apparaît sur le site. Les photographies originales ne font **pas** partie du projet ; le fichier `.gitignore` empêche d'en ajouter par erreur dans un dépôt Git.
 - **Leaflet** (BSD-2), **OpenStreetMap** (ODbL), polices **Inter** et **Playfair Display** (SIL OFL).
@@ -146,13 +147,13 @@ Avant `git commit`, la commande `git status` affiche la liste des fichiers qui s
 
 ---
 
-## 7. Tests effectués (décembre 2026, refaits après l'ajout des photographies personnelles)
+## 7. Tests effectués (refaits le 7 décembre 2026, version finale)
 
-- 9 pages testées dans Chrome, sur ordinateur (1366 px) et téléphone (390 px) : aucune erreur JavaScript, aucune image manquante, aucun lien interne cassé, aucun débordement horizontal.
+- 10 pages testées dans Chrome, sur ordinateur (1366 px) et téléphone (390 px), et contrôle du défilement horizontal à 390, 768, 1024, 1200, 1261, 1366 et 1920 px : aucune erreur JavaScript, aucune image manquante, aucun lien interne cassé, aucun débordement.
 - 30 tests d'interaction automatisés réussis : thème, recherche, retour en haut, ligne du temps, carte (Leaflet, carte hors ligne et bascule automatique sans connexion), galerie, fiches culturelles, filtres de l'annuaire, quiz complet (score et progression), menu mobile, partage.
 - Validation HTML (html-validate) : 0 erreur.
 - Accessibilité (axe-core, WCAG 2 A et AA), en mode clair et en mode sombre : 0 problème.
-- Liens externes vérifiés : tous répondent ; quelques sites (Encyclopédie canadienne, Hôpital Montfort, Ombudsman) bloquent les robots de vérification mais s'ouvrent normalement dans un navigateur.
+- Liens externes vérifiés (118 adresses uniques) : 116 répondent ; 2 sites (Hôpital Montfort, Ombudsman) bloquent les robots de vérification mais s'ouvrent normalement dans un navigateur.
 
 ---
 

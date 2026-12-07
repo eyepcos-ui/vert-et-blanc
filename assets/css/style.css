@@ -152,7 +152,7 @@ button, input, select { font: inherit; color: inherit; }
 :root[data-theme="dark"] .theme-toggle .icone-lune { display: block; }
 .nav-toggle { display: none; }
 
-@media (max-width: 1180px) {
+@media (max-width: 1260px) {
   .nav-toggle { display: inline-grid; }
   .nav {
     position: fixed; inset: var(--header-h) 0 auto 0; margin: 0; max-height: calc(100dvh - var(--header-h)); overflow-y: auto;
@@ -771,3 +771,127 @@ html[data-theme="dark"] .section--motif::before { opacity: .08; }
   .portrait-cadre { max-width: 270px; }
   .portrait-cadre__image::before { inset: -10px 10px 10px -10px; }
 }
+
+/* ==========================================================================
+   Optimisation GEN1038 : dossiers, symboles, dimensions, institutions, projet
+   ========================================================================== */
+.container--moyen { width: min(100% - 2.5rem, 980px); margin-inline: auto; }
+.mt-3 { margin-top: 3.5rem; }
+.source { font-size: .85rem; color: var(--texte-doux); }
+
+/* Dossiers d'analyse (éléments <details> natifs, accessibles au clavier) */
+.dossier { background: var(--surface); border: 1px solid var(--bordure); border-radius: var(--rayon); box-shadow: var(--ombre); margin-bottom: 1rem; overflow: hidden; }
+.dossier > summary { list-style: none; cursor: pointer; padding: 1.2rem 3.4rem 1.2rem 1.4rem; position: relative; display: grid; gap: .15rem; }
+.dossier > summary::-webkit-details-marker { display: none; }
+.dossier > summary::after { content: ""; position: absolute; right: 1.3rem; top: 50%; width: 12px; height: 12px; border-right: 2.5px solid var(--accent); border-bottom: 2.5px solid var(--accent); transform: translateY(-70%) rotate(45deg); transition: transform var(--transition); }
+.dossier[open] > summary::after { transform: translateY(-30%) rotate(225deg); }
+.dossier > summary:hover { background: var(--vert-pale); }
+.dossier > summary:focus-visible { outline: 3px solid var(--or); outline-offset: -3px; }
+.dossier__date { font-size: .78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+.dossier__titre { font-family: var(--police-titre); font-size: clamp(1.2rem, 2.4vw, 1.5rem); font-weight: 700; color: var(--texte); }
+.dossier__resume { color: var(--texte-doux); font-size: .95rem; }
+.dossier__corps { padding: 0 1.4rem 1.4rem; border-top: 1px solid var(--bordure); }
+.dossier__grille { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-top: 1.2rem; }
+.dossier__bloc { background: var(--surface-2); border-radius: var(--rayon-s); padding: 1rem 1.1rem; border-left: 4px solid var(--accent); }
+.dossier__bloc:last-child { grid-column: 1 / -1; border-left-color: var(--or); }
+.dossier__bloc h4 { font-family: var(--police-texte); font-size: .82rem; text-transform: uppercase; letter-spacing: .08em; color: var(--accent); margin: 0 0 .4rem; }
+.dossier__bloc p { margin: 0; font-size: .96rem; }
+.dossier-lien { margin-top: 1.5rem; padding: 1.2rem 1.4rem; border-radius: var(--rayon); background: var(--vert-clair); }
+.analyse { display: grid; gap: .8rem; margin: 1.2rem 0 0; }
+.analyse > div { background: var(--surface-2); border-radius: var(--rayon-s); padding: .9rem 1.1rem; border-left: 4px solid var(--accent); }
+.analyse dt { font-weight: 700; margin-bottom: .25rem; }
+.analyse dd { margin: 0; color: var(--texte-doux); }
+
+/* Contributions des personnages */
+.bio__apport { display: grid; gap: .45rem; margin: .8rem 0; font-size: .9rem; }
+.bio__apport > div { display: grid; grid-template-columns: 7.5rem 1fr; gap: .6rem; align-items: baseline; }
+.bio__apport dt { font-weight: 700; font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--accent); }
+.bio__apport dd { margin: 0; }
+
+/* Symboles */
+.symbole { padding: 1.5rem; border-radius: var(--rayon); background: var(--surface); border: 1px solid var(--bordure); box-shadow: var(--ombre); display: flex; flex-direction: column; }
+.symbole__icone { height: 64px; display: flex; align-items: center; color: var(--accent); margin-bottom: .8rem; }
+.symbole__icone svg { height: 56px; width: auto; }
+.symbole__icone img { border-radius: 4px; box-shadow: var(--ombre); }
+.symbole__note { font-size: 2.6rem; line-height: 1; }
+.symbole__date { font-family: var(--police-titre); font-weight: 700; font-size: 2.2rem; line-height: 1; }
+.symbole__date small { font-size: .9rem; margin-left: .3rem; color: var(--texte-doux); }
+.symbole h3 { font-family: var(--police-texte); font-size: 1.12rem; font-weight: 700; }
+.symbole p { font-size: .94rem; }
+.symbole__source { margin-top: auto; margin-bottom: 0; font-size: .8rem; color: var(--texte-doux); }
+
+/* Sept dimensions culturelles */
+.sommaire-dimensions { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 2rem; }
+.sommaire-dimensions a { padding: .45rem .95rem; border-radius: 999px; border: 1px solid var(--bordure); background: var(--surface); text-decoration: none; font-weight: 600; font-size: .9rem; }
+.sommaire-dimensions a:hover { background: var(--vert-clair); }
+.dimensions { display: grid; gap: 1.6rem; }
+.dimension { display: grid; grid-template-columns: minmax(220px, 340px) 1fr; gap: 1.8rem; padding: 1.4rem; border-radius: 20px; background: var(--surface); border: 1px solid var(--bordure); box-shadow: var(--ombre); scroll-margin-top: calc(var(--header-h) + 1rem); }
+.dimension__media { margin: 0; }
+.dimension__media img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 14px; }
+.dimension__media figcaption { font-size: .75rem; color: var(--texte-doux); margin-top: .4rem; }
+.dimension__media--icone { aspect-ratio: 4 / 3; border-radius: 14px; display: grid; place-items: center; color: #fff; background: linear-gradient(135deg, var(--vert) 0%, var(--vert-fonce) 70%, var(--or) 140%); }
+.dimension__media--icone svg { width: 34%; height: auto; opacity: .9; }
+.dimension__num { font-family: var(--police-titre); font-size: 2rem; font-weight: 700; color: var(--or); line-height: 1; }
+.dimension h3 { margin: .2rem 0 .8rem; }
+.dimension h4 { font-family: var(--police-texte); font-size: .8rem; text-transform: uppercase; letter-spacing: .09em; color: var(--accent); margin: 1rem 0 .4rem; }
+.dimension .liste-coches { font-size: .95rem; }
+.dimension__lien { padding: .8rem 1rem; border-radius: var(--rayon-s); background: var(--vert-clair); font-size: .93rem; }
+
+/* Appréciation personnelle et marqueurs à valider / à compléter */
+.appreciation { margin-top: 1rem; padding: 1rem 1.2rem; border-radius: var(--rayon-s); background: var(--surface-2); border-left: 4px solid var(--or); font-family: var(--police-titre); font-style: italic; font-size: 1.02rem; }
+.appreciation--carte { margin-top: 0; height: 100%; }
+.appreciation__titre { font-family: var(--police-texte); font-style: normal; font-weight: 700; font-size: .85rem; text-transform: uppercase; letter-spacing: .08em; color: var(--accent); margin-bottom: .5rem; display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.a-valider { font-size: .68rem; letter-spacing: .04em; padding: .15rem .55rem; border-radius: 999px; background: var(--or-clair); color: var(--texte); border: 1px dashed var(--or); }
+.a-completer { padding: 1.1rem 1.3rem; border-radius: var(--rayon-s); border: 2px dashed var(--or); background: var(--or-clair); }
+.a-completer__titre { font-weight: 700; margin-bottom: .4rem; }
+
+/* Cornwall : piliers et réflexion */
+.pilier { padding: 1.3rem; border-radius: var(--rayon); background: var(--surface); border: 1px solid var(--bordure); box-shadow: var(--ombre); font-size: .93rem; }
+.pilier h4 { font-family: var(--police-texte); font-size: 1.1rem; font-weight: 700; margin: 0 0 .6rem; }
+.reflexion { padding: clamp(1.4rem, 3vw, 2.2rem); border-radius: 20px; background: var(--surface); border: 1px solid var(--bordure); box-shadow: var(--ombre-forte); border-top: 5px solid var(--or); font-family: var(--police-titre); font-size: 1.05rem; line-height: 1.7; }
+.reflexion p { font-style: italic; }
+.reflexion .appreciation__titre { font-style: normal; }
+
+/* Page « Mon projet » */
+.fiche-projet { padding: clamp(1.5rem, 4vw, 2.6rem); border-radius: 22px; background: var(--surface); border: 1px solid var(--bordure); box-shadow: var(--ombre-forte); border-top: 6px solid var(--accent); }
+.fiche-projet__tete { display: flex; gap: 1rem; align-items: center; margin-bottom: 1.4rem; }
+.fiche-projet__tete h2 { margin: 0; }
+.fiche-projet__infos { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; margin: 0 0 1.6rem; }
+.fiche-projet__infos > div { padding: .8rem 1rem; border-radius: var(--rayon-s); background: var(--surface-2); }
+.fiche-projet__infos dt { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--texte-doux); font-weight: 700; }
+.fiche-projet__infos dd { margin: .15rem 0 0; font-weight: 600; overflow-wrap: anywhere; }
+.deux-colonnes--haut { align-items: start; }
+.rubrique-mini { display: grid; gap: .35rem; padding: 1.3rem; text-decoration: none; color: inherit; }
+.rubrique-mini strong { font-family: var(--police-titre); font-size: 1.15rem; color: var(--accent); }
+.rubrique-mini span { color: var(--texte-doux); font-size: .93rem; }
+.etapes-projet { list-style: none; padding: 0; margin: 0; counter-reset: etape; display: grid; gap: 1rem; }
+.etapes-projet li { counter-increment: etape; position: relative; padding: 1.1rem 1.3rem 1.1rem 4.2rem; border-radius: var(--rayon); background: var(--surface); border: 1px solid var(--bordure); box-shadow: var(--ombre); }
+.etapes-projet li::before { content: counter(etape); position: absolute; left: 1.2rem; top: 1.1rem; width: 2.2rem; height: 2.2rem; border-radius: 50%; display: grid; place-items: center; background: var(--accent); color: var(--accent-texte); font-weight: 700; }
+.etapes-projet h3 { font-family: var(--police-texte); font-size: 1.05rem; font-weight: 700; margin: 0 0 .3rem; }
+.etapes-projet p { margin: 0; color: var(--texte-doux); }
+.table-scroll { overflow-x: auto; border: 1px solid var(--bordure); border-radius: var(--rayon); box-shadow: var(--ombre); }
+.tableau-difficultes { width: 100%; border-collapse: collapse; background: var(--surface); font-size: .95rem; }
+.tableau-difficultes th, .tableau-difficultes td { padding: .9rem 1rem; border-bottom: 1px solid var(--bordure); text-align: left; vertical-align: top; }
+.tableau-difficultes th { background: var(--vert-clair); }
+.tableau-difficultes td:first-child { width: 50%; }
+.encadre-ia { padding: 1.2rem 1.4rem; border-radius: var(--rayon-s); background: var(--vert-clair); border-left: 5px solid var(--accent); }
+
+@media (max-width: 860px) {
+  .dossier__grille { grid-template-columns: 1fr; }
+  .dimension { grid-template-columns: 1fr; }
+  .fiche-projet__infos { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 640px) {
+  .fiche-projet__infos { grid-template-columns: 1fr; }
+  .bio__apport > div { grid-template-columns: 1fr; gap: .1rem; }
+  .tableau-difficultes td:first-child { width: auto; }
+}
+
+/* Contrastes AA des petits libellés (vérifiés avec axe-core) */
+:root { --vert-texte: #006b31; --or-fonce: #7a5c00; }
+html[data-theme="dark"] { --vert-texte: #6fdc9c; --or-fonce: var(--or-texte); }
+.dossier__date, .dossier__bloc h4, .bio__apport dt, .dimension h4, .appreciation__titre, .rubrique-mini strong { color: var(--vert-texte); }
+.dimension__num { color: var(--or-fonce); }
+
+/* Empêche le défilement horizontal causé par les animations d'apparition latérale */
+body { overflow-x: clip; }

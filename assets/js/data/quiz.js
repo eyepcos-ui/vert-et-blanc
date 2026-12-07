@@ -115,5 +115,26 @@ window.VB_QUIZ = [
     bonne: 1,
     explication: "L'AFO est née en 2006 de la fusion de l'ACFO provinciale et de la Direction Entente Canada-communauté Ontario.",
     source: "Encyclopédie canadienne, « Assemblée de la francophonie de l'Ontario »"
+  },
+  {
+    question: "En 1979, pourquoi des parents de Penetanguishene ont-ils ouvert une « école de la résistance » ?",
+    options: ["Pour protester contre le Règlement 17", "Parce que le conseil scolaire refusait de créer une école secondaire de langue française", "Pour célébrer le premier lever du drapeau", "Pour sauver un hôpital francophone"],
+    bonne: 1,
+    explication: "Le conseil scolaire du comté de Simcoe refusait une école secondaire de langue française. L'École secondaire de la Huronie a ouvert sans autorisation le 3 septembre 1979 ; l'École secondaire Le Caron a ouvert en 1982.",
+    source: "Radio-Canada ; La Clé d'la Baie en Huronie"
+  },
+  {
+    question: "Que désigne le « jeudi noir » du 15 novembre 2018 ?",
+    options: ["La fermeture de l'Hôpital Montfort", "L'adoption du Règlement 17", "L'annonce de l'abandon du financement de l'Université de l'Ontario français et de l'abolition du Commissariat aux services en français", "La création du drapeau franco-ontarien"],
+    bonne: 2,
+    explication: "Ces compressions ont provoqué une quarantaine de rassemblements le 1er décembre 2018. L'université a été sauvée par une entente de financement Canada-Ontario signée le 22 janvier 2020.",
+    source: "CBC News, 2018 ; Patrimoine canadien, 2020"
+  },
+  {
+    question: "Quelle chanson est devenue l'hymne franco-ontarien en 2017 ?",
+    options: ["« Notre place »", "« Mon pays »", "« Le Ça ira »", "« Vert et blanc »"],
+    bonne: 0,
+    explication: "« Notre place », de Paul Demers et François Dubé, a été présentée pour la première fois le 18 novembre 1989. L'Assemblée législative l'a adoptée à l'unanimité comme hymne franco-ontarien en mars 2017.",
+    source: "Encyclopédie canadienne, « Paul Demers »"
   }
 ];

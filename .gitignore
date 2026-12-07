@@ -25,3 +25,10 @@ desktop.ini
 
 # Guide de présentation orale : reste privé
 PRESENTATION.md
+
+# Livrables scolaires (rapports Word/PDF, archive ZIP, captures) :
+# remis à l'enseignante, non publiés sur le site
+LIVRABLES_PROJET_FINAL/
+
+# Rapport de conformité : remis avec les livrables, non publié
+RAPPORT_CONFORMITE.md

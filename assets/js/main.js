@@ -92,7 +92,7 @@
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && nav.classList.contains("is-open")) { fermerMenu(); navToggle.focus(); }
     });
-    window.addEventListener("resize", function () { if (window.innerWidth > 1180) fermerMenu(); });
+    window.addEventListener("resize", function () { if (window.innerWidth > 1260) fermerMenu(); });
   }
 
   /* ---------- Thème clair / sombre ---------- */

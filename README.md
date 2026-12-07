@@ -104,32 +104,34 @@ Dans Chrome ou Edge, appuyez sur **F12**, puis sur l'icône de téléphone/table
 
 ---
 
-## 5. Publier gratuitement sur Internet avec GitHub Pages
+## 5. Le site est publié (GitHub Pages, gratuit)
 
-> Rien n'a été publié. Ces étapes sont à faire **seulement si vous le souhaitez**. GitHub Pages est gratuit.
+- **Adresse du site** : https://eyepcos-ui.github.io/vert-et-blanc/
+- **Dépôt GitHub** : https://github.com/eyepcos-ui/vert-et-blanc
+- Hébergement **gratuit**, HTTPS activé, aucun nom de domaine acheté, aucune carte bancaire.
+- Les envois sont signés avec l'adresse anonyme GitHub (`…@users.noreply.github.com`) : votre courriel personnel n'est pas public.
+- `PRESENTATION.md` et les fichiers listés dans `.gitignore` ne sont **pas** publiés.
 
-1. **Créer un compte** gratuit sur https://github.com
-2. **Créer un dépôt** : bouton **New repository**. Nom suggéré : `vert-et-blanc`. Cochez **Public**. Cliquez sur **Create repository**.
-3. **Envoyer les fichiers** (méthode sans ligne de commande) :
-   sur la page du dépôt, cliquez sur **uploading an existing file**, puis glissez-déposez **tout le contenu** du dossier `VERT-ET-BLANC` (les fichiers et les dossiers `assets` et `outils`, pas le dossier lui-même). Cliquez sur **Commit changes**.
-4. **Activer GitHub Pages** : onglet **Settings** › **Pages** › *Source* : **Deploy from a branch** › *Branch* : **main** et **/(root)** › **Save**.
-5. Après une ou deux minutes, votre site est en ligne à l'adresse :
-   `https://VOTRE-NOM-UTILISATEUR.github.io/vert-et-blanc/`
+### Publier une modification (3 commandes)
 
-**Méthode avec Git (dans le terminal de VS Code)**, si vous préférez :
-```
-git init
-git add .
-git commit -m "Vert et blanc, clic par clic"
-git branch -M main
-git remote add origin https://github.com/VOTRE-NOM-UTILISATEUR/vert-et-blanc.git
-git push -u origin main
-```
-Puis faites l'étape 4.
+1. Modifiez vos fichiers dans VS Code et enregistrez (**Ctrl + S**).
+2. Si vous avez changé un texte : `node outils/generer-index-recherche.js` (met à jour le moteur de recherche).
+3. Vérifiez sur votre ordinateur : `node outils/serveur-local.js` puis http://localhost:3000 (**Ctrl + C** pour arrêter).
+4. Dans le terminal de VS Code, tapez :
+   ```
+   git add .
+   git commit -m "Décrire ici la modification"
+   git push
+   ```
+5. Attendez une à deux minutes, puis rechargez le site (**Ctrl + F5**).
 
-Autres hébergeurs statiques gratuits possibles : Netlify (glisser-déposer du dossier sur https://app.netlify.com/drop) ou Cloudflare Pages.
+Avant `git commit`, la commande `git status` affiche la liste des fichiers qui seront envoyés : vérifiez qu'aucune photo originale ou donnée privée n'y figure.
 
-Une fois le site en ligne, les boutons de partage (Facebook, X, LinkedIn) fonctionneront avec la vraie adresse du site.
+**Sans ligne de commande** : dans VS Code, icône **Contrôle de code source** (barre de gauche) › écrire un message › **Valider** › **Synchroniser les modifications**.
+
+**Ajouter une photo personnelle** : n'ajoutez que des images déjà anonymisées et sans métadonnées dans `assets/images/personnel/`. Ne placez jamais d'original dans ce dossier.
+
+**Retirer le site d'Internet** (si besoin un jour) : sur GitHub, dépôt › **Settings** › **Pages** › **Unpublish site**, ou **Settings** › **General** › **Delete this repository**.
 
 ---
 

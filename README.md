@@ -21,9 +21,9 @@ Découvrir notre histoire, célébrer notre culture, vivre notre francophonie.
 | `patrimoine.html` | **Rubrique 2** : carte interactive (14 lieux), lieux de mémoire, galerie photo avec visionneuse |
 | `culture.html` | **Rubrique 3** : six symboles expliqués (drapeau, lys, trille, couleurs, hymne « Notre place », 25 septembre), sept dimensions culturelles avec appréciations, 10 fiches culturelles, influence des institutions, chronique « Mon regard » |
 | `vivre-en-francais.html` | **Rubrique 4** : droits, gros plan sur Cornwall (quatre piliers de l'intégration, réflexion personnelle), 6 étapes pour les nouveaux arrivants, analyse de huit institutions et organismes, annuaire filtrable de 33 organismes |
-| `parcours.html` | « Mon parcours dans la francophonie ontarienne » : portrait de l'auteur, texte personnel, section « Une famille, deux cultures, une langue en partage » (image anonymisée), signature |
+| `parcours.html` | « Mon parcours dans la francophonie ontarienne » : mon portrait, texte personnel, section « Une famille, deux cultures, une langue en partage » (image anonymisée), signature |
 | `quiz.html` | Quiz de 19 questions : correction automatique, barre de progression, score final |
-| `projet.html` | « Mon projet et mes apprentissages » : fiche du projet, objectifs, étapes réelles, difficultés et solutions, bilan (passages à valider par l'auteur) |
+| `projet.html` | « Mon projet et mes apprentissages » : fiche du projet, objectifs, étapes réelles, difficultés et solutions, bilan |
 | `references.html` | Bibliographie, crédits photographiques, méthode de vérification, avis |
 | `404.html` | Page « introuvable » (utilisée par GitHub Pages) |
 
@@ -76,16 +76,7 @@ Le site utilise uniquement **HTML5, CSS3 et JavaScript natif**. Aucun CMS, aucun
 ### Méthode A — la plus simple (double-clic)
 Ouvrez le dossier `VERT-ET-BLANC` dans l'Explorateur de fichiers et double-cliquez sur `index.html`. Le site s'ouvre dans votre navigateur. Tout fonctionne, y compris hors ligne (la carte détaillée a besoin d'Internet ; sans connexion, une carte simplifiée s'affiche automatiquement).
 
-### Méthode B — recommandée (serveur local)
-1. Dans Visual Studio Code, ouvrez le terminal : menu **Terminal › Nouveau terminal**.
-2. Tapez la commande suivante, puis appuyez sur Entrée :
-   ```
-   node outils/serveur-local.js
-   ```
-3. Ouvrez votre navigateur à l'adresse **http://localhost:3000**
-4. Pour arrêter le serveur : cliquez dans le terminal et appuyez sur **Ctrl + C**.
-
-### Méthode C — extension « Live Server » de VS Code
+### Méthode B — extension « Live Server » de VS Code
 Installez l'extension gratuite *Live Server* (Ritwick Dey), faites un clic droit sur `index.html` › **Open with Live Server**. La page se recharge automatiquement à chaque modification.
 
 ### Tester l'affichage sur téléphone
@@ -108,7 +99,6 @@ Dans Chrome ou Edge, appuyez sur **F12**, puis sur l'icône de téléphone/table
 ## 5. Le site est publié (GitHub Pages, gratuit)
 
 - **Adresse du site** : https://eyepcos-ui.github.io/vert-et-blanc/
-- **Dépôt GitHub** : https://github.com/eyepcos-ui/vert-et-blanc
 - Hébergement **gratuit**, HTTPS activé, aucun nom de domaine acheté, aucune carte bancaire.
 - Les envois sont signés avec l'adresse anonyme GitHub (`…@users.noreply.github.com`) : votre courriel personnel n'est pas public.
 - `PRESENTATION.md` et les fichiers listés dans `.gitignore` ne sont **pas** publiés.
@@ -117,7 +107,7 @@ Dans Chrome ou Edge, appuyez sur **F12**, puis sur l'icône de téléphone/table
 
 1. Modifiez vos fichiers dans VS Code et enregistrez (**Ctrl + S**).
 2. Si vous avez changé un texte : `node outils/generer-index-recherche.js` (met à jour le moteur de recherche).
-3. Vérifiez sur votre ordinateur : `node outils/serveur-local.js` puis http://localhost:3000 (**Ctrl + C** pour arrêter).
+3. Vérifiez sur votre ordinateur : double-clic sur `index.html` ou extension Live Server.
 4. Dans le terminal de VS Code, tapez :
    ```
    git add .
@@ -147,12 +137,12 @@ Avant `git commit`, la commande `git status` affiche la liste des fichiers qui s
 
 ---
 
-## 7. Tests effectués (refaits le 7 décembre 2026, version finale)
+## 7. Tests effectués
 
 - 10 pages testées dans Chrome, sur ordinateur (1366 px) et téléphone (390 px), et contrôle du défilement horizontal à 390, 768, 1024, 1200, 1261, 1366 et 1920 px : aucune erreur JavaScript, aucune image manquante, aucun lien interne cassé, aucun débordement.
-- 30 tests d'interaction automatisés réussis : thème, recherche, retour en haut, ligne du temps, carte (Leaflet, carte hors ligne et bascule automatique sans connexion), galerie, fiches culturelles, filtres de l'annuaire, quiz complet (score et progression), menu mobile, partage.
-- Validation HTML (html-validate) : 0 erreur.
-- Accessibilité (axe-core, WCAG 2 A et AA), en mode clair et en mode sombre : 0 problème.
+- Interactions vérifiées : thème, recherche, retour en haut, ligne du temps, carte (Leaflet, carte hors ligne et bascule automatique sans connexion), galerie, fiches culturelles, filtres de l'annuaire, quiz complet (score et progression), menu mobile, partage.
+- Validation HTML : 0 erreur.
+- Accessibilité (WCAG 2 A et AA), en mode clair et en mode sombre : 0 problème.
 - Liens externes vérifiés (118 adresses uniques) : 116 répondent ; 2 sites (Hôpital Montfort, Ombudsman) bloquent les robots de vérification mais s'ouvrent normalement dans un navigateur.
 
 ---

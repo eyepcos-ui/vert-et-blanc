@@ -18,7 +18,7 @@ const RACINE = path.resolve(__dirname, "..");
 const PAGES = {
   "index.html": "Accueil", "histoire.html": "Notre histoire", "patrimoine.html": "Notre patrimoine",
   "culture.html": "Culture vivante", "vivre-en-francais.html": "Vivre en français", "parcours.html": "Mon parcours",
-  "quiz.html": "Quiz", "references.html": "Sources"
+  "quiz.html": "Quiz", "projet.html": "Mon projet", "references.html": "Sources"
 };
 
 function decoder(s) {
